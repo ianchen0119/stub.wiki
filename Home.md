@@ -1,0 +1,6 @@
+- [net device structure](https://www.itread01.com/content/1547223483.html)
+- [init_net (linux source code)](https://elixir.bootlin.com/linux/latest/source/net/core/net_namespace.c#L47)
+- [struct net_device 網路裝置結構體詳解](https://www.itread01.com/content/1546823175.html)
+- [网卡驱动：数据包发送的流控机制-netif_start_queue/netif_wake_queue/netif_stop_queue](https://blog.csdn.net/Whisper_J/article/details/8636428)
+- [網路驅動程式實驗 使用ＱＥＭＵ](https://hzliu123.github.io/linux-kernel/network-driver-lab.pdf)
+- [如何撰寫一個ethernet實體層的driver](https://victoryuembeddedlinux.blogspot.com/2009/10/ethernetdriver.html)
